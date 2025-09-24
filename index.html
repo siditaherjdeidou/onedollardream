@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>One Dollar Dream — Make It Happen</title>
+  <meta name="description" content="$1 from 1,000,000 people to reach a $1,000,000 goal. A simple, hopeful idea: give $1, share the dream, and help it come true." />
+
+  <!-- Icons -->
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png" />
+  <meta name="theme-color" content="#7c3aed"/>
+
+  <!-- Social / Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="One Dollar Dream — Make It Happen" />
+  <meta property="og:description" content="$1 from 1,000,000 people to reach a $1,000,000 goal. Give $1, share, and help it come true." />
+  <meta property="og:image" content="og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="One Dollar Dream — Make It Happen" />
+  <meta name="twitter:description" content="$1 from 1,000,000 people. Give $1, share, and help it come true." />
+  <meta name="twitter:image" content="og-image.png" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--brand:#7c3aed;--ink:#0f172a}
+    html{scroll-behavior:smooth}
+    body{font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial;color:var(--ink)}
+    .display{font-family:"Playfair Display",serif;letter-spacing:-0.01em}
+    .card{border:1px solid rgba(15,23,42,.085);border-radius:18px;background:#fff;box-shadow:0 12px 35px rgba(2,6,23,.06)}
+    .btn{display:inline-flex;align-items:center;justify-content:center;border-radius:12px;padding:.85rem 1.05rem;font-weight:700}
+    .btn-primary{background:var(--brand);color:#fff}
+    .btn-primary:hover{background:#6d28d9}
+    .btn-ghost{border:1px solid #e2e8f0}
+    .glass{backdrop-filter:blur(10px);background:rgba(255,255,255,.72)}
+    .bg-soft{background:linear-gradient(180deg,#faf7ff 0%,#ffffff 60%)}
+    @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+  </style>
+</head>
+<body class="antialiased bg-soft">
+  <!-- Header -->
+  <header class="sticky top-0 z-40 border-b bg-white/80 glass">
+    <div class="mx-auto max-w-6xl px-4 h-16 flex items-center justify-between">
+      <a href="#home" class="flex items-center gap-3">
+        <img src="favicon.svg" alt="$1" class="h-9 w-9 rounded-lg" />
+        <div class="leading-tight">
+          <div class="display text-xl">One Dollar Dream</div>
+          <div class="text-[11px] text-slate-500">A million hearts • One dollar each</div>
+        </div>
+      </a>
+      <nav class="hidden md:flex items-center gap-7 text-sm text-slate-600">
+        <a class="hover:text-slate-900" href="#story">Story</a>
+        <a class="hover:text-slate-900" href="#how">How it works</a>
+        <a class="hover:text-slate-900" href="#faq">FAQ</a>
+        <a class="btn btn-primary" href="#contribute">Contribute $1</a>
+      </nav>
+      <button id="menu" class="md:hidden rounded-lg border px-3 py-2 text-slate-700">Menu</button>
+    </div>
+    <div id="mobile" class="hidden md:hidden border-t bg-white">
+      <div class="mx-auto max-w-6xl px-4 py-3 grid gap-2">
+        <a href="#story" class="py-2">Story</a>
+        <a href="#how" class="py-2">How it works</a>
+        <a href="#faq" class="py-2">FAQ</a>
+        <a href="#contribute" class="btn btn-primary">Contribute $1</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section id="home" class="relative">
+      <div class="relative">
+        <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?q=80&w=2400&auto=format&fit=crop" alt="Sunrise over mountains" class="w-full h-[54vh] md:h-[66vh] object-cover" loading="eager" fetchpriority="high">
+        <div class="absolute inset-0 bg-gradient-to-r from-black/65 via-black/35 to-transparent"></div>
+      </div>
+      <div class="mx-auto max-w-6xl px-4">
+        <div class="-mt-28 md:-mt-36 max-w-3xl text-white">
+          <span class="rounded-full bg-white/10 ring-1 ring-white/20 px-3 py-1 text-xs inline-flex items-center gap-2">$1 • Share • Believe <span class="h-1.5 w-1.5 rounded-full bg-emerald-400"></span></span>
+          <h1 class="display text-4xl md:text-6xl font-bold mt-3 leading-tight">Let’s prove a dream can come true for a single dollar.</h1>
+          <p class="mt-4 text-slate-200 text-lg">If one million people give $1 and pass it on, we reach $1,000,000. Not for a corporation. For a person. For hope. For the feeling that we can still change a life together.</p>
+          <div class="mt-6 flex flex-wrap gap-3">
+            <a href="#contribute" class="btn btn-primary">Contribute $1 now</a>
+            <button id="shareTop" class="btn btn-ghost">Share this idea</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Progress -->
+    <section class="py-12">
+      <div class="mx-auto max-w-4xl px-4">
+        <div class="card p-6">
+          <div class="flex items-center justify-between">
+            <h2 class="display text-2xl">The Path to 1,000,000</h2>
+            <div class="text-sm text-slate-600">$1 each • goal $1,000,000</div>
+          </div>
+          <div class="mt-4">
+            <div class="h-3 w-full rounded-full bg-slate-100 overflow-hidden">
+              <div id="bar" class="h-full bg-[var(--brand)]" style="width:0%"></div>
+            </div>
+            <div class="mt-3 flex items-center justify-between text-sm text-slate-600">
+              <div><span id="count">0</span> people contributed</div>
+              <div>Raised: $<span id="raised">0</span> / $1,000,000</div>
+            </div>
+          </div>
+          <div class="mt-4 text-xs text-slate-500">Numbers update locally for testing. If connected to a backend, they’ll reflect real totals.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Letter -->
+    <section id="story" class="py-14">
+      <div class="mx-auto max-w-3xl px-4">
+        <article class="prose prose-slate lg:prose-lg">
+          <h2 class="display !mb-2">A letter to you</h2>
+          <p class="lead">You don’t know me. And maybe that’s the point. This isn’t about who I am—it’s about who we could be together for one simple dollar.</p>
+          <p>We scroll through big promises every day. But what if hope was small? What if it fit in your pocket, your palm, your spare change tray? What if a million ordinary “yes” answers built one extraordinary proof—that strangers still lift strangers, and a dream can cross a finish line one tiny step at a time.</p>
+          <p>That’s the idea. Not a trick. Not a get-rich scheme. Just a quiet experiment in belief: <strong>if one million people give $1 and pass it on, the total becomes $1,000,000</strong>. And somewhere in that total is the moment where someone says, “I didn’t think it was possible, and now I do.”</p>
+          <p>If this moved you even a little—give a dollar. Then send this page to two friends. We don’t need much from anyone. We just need many of us, together.</p>
+          <p class="font-semibold">Your $1 is more than money. It’s a vote for hope. Thank you for believing.</p>
+        </article>
+        <div class="mt-8 flex items-center gap-4">
+          <img src="IMG_1713.JPG" alt="Habib" class="h-14 w-14 rounded-full object-cover border border-slate-300 shadow" loading="lazy">
+          <div>
+            <div class="font-semibold">Habib</div>
+            <div class="text-sm text-slate-600">Hi, I’m Habib — this dream is real to me. I believe one small act can change everything. Thank you for being part of it.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- How it works -->
+    <section id="how" class="py-14 bg-white">
+      <div class="mx-auto max-w-6xl px-4">
+        <h2 class="display text-3xl font-bold">How it works</h2>
+        <div class="mt-8 grid md:grid-cols-4 gap-6 text-sm">
+          <div class="card p-6"><div class="text-slate-400 text-2xl font-bold">01</div><h3 class="mt-2 font-semibold">Give $1</h3><p class="text-slate-600 mt-1">Choose your payment method and contribute a single dollar.</p></div>
+          <div class="card p-6"><div class="text-slate-400 text-2xl font-bold">02</div><h3 class="mt-2 font-semibold">Mark your step</h3><p class="text-slate-600 mt-1">We increment the counter (and later, reflect real totals).</p></div>
+          <div class="card p-6"><div class="text-slate-400 text-2xl font-bold">03</div><h3 class="mt-2 font-semibold">Share the idea</h3><p class="text-slate-600 mt-1">Send this to two friends. That’s how small becomes big.</p></div>
+          <div class="card p-6"><div class="text-slate-400 text-2xl font-bold">04</div><h3 class="mt-2 font-semibold">Track the progress</h3><p class="text-slate-600 mt-1">Watch the bar move to 1,000,000. Every person counts.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contribute -->
+    <section id="contribute" class="py-16">
+      <div class="mx-auto max-w-4xl px-4">
+        <div class="card p-6">
+          <h2 class="display text-3xl">Contribute $1</h2>
+          <p class="mt-2 text-slate-600">Choose a method below. All payments are processed on secure third‑party pages.</p>
+          <div class="mt-5 grid md:grid-cols-3 gap-3">
+            <a href="https://buy.stripe.com/8x24gyguQaFMeQJbUQefC00" class="btn btn-primary w-full" target="_blank" rel="noopener">Card / Apple Pay / Google Pay (Stripe)</a>
+            <a href="#" class="btn btn-ghost w-full" target="_blank" rel="noopener">PayPal</a>
+            <a href="#" class="btn btn-ghost w-full" target="_blank" rel="noopener">Cash App</a>
+          </div>
+          <div class="mt-6 grid sm:grid-cols-2 gap-3">
+            <button id="markPaid" class="btn btn-ghost w-full">I paid $1 — mark my step</button>
+            <button id="share" class="btn btn-ghost w-full">Share this idea</button>
+          </div>
+          <p class="mt-3 text-xs text-slate-500">Transparency: This page does not guarantee any personal financial return. It is a voluntary $1 contribution to reach a community goal.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="py-14 bg-slate-50">
+      <div class="mx-auto max-w-4xl px-4">
+        <h2 class="display text-3xl font-bold">FAQ</h2>
+        <div class="mt-6 grid md:grid-cols-2 gap-6">
+          <details class="card p-6 group">
+            <summary class="cursor-pointer font-semibold list-none flex items-center justify-between">Is this a promise I’ll get money back?<span class="text-slate-400 group-open:rotate-45 transition">＋</span></summary>
+            <p class="mt-3 text-slate-600 text-sm">No. This is a voluntary $1 contribution to prove that small kindness at scale can change a life. There’s no financial return promised.</p>
+          </details>
+          <details class="card p-6 group">
+            <summary class="cursor-pointer font-semibold list-none flex items-center justify-between">Where does the money go?<span class="text-slate-400 group-open:rotate-45 transition">＋</span></summary>
+            <p class="mt-3 text-slate-600 text-sm">Funds go directly to the account that owns the payment links (you). For full transparency, publish periodic screenshots or totals from your payment processors. We can add a backend to sync real totals later.</p>
+          </details>
+          <details class="card p-6 group">
+            <summary class="cursor-pointer font-semibold list-none flex items-center justify-between">Why only $1?<span class="text-slate-400 group-open:rotate-45 transition">＋</span></summary>
+            <p class="mt-3 text-slate-600 text-sm">Because it’s light, inclusive, and about participation—$1 + sharing the idea.</p>
+          </details>
+          <details class="card p-6 group">
+            <summary class="cursor-pointer font-semibold list-none flex items-center justify-between">How will the counter be accurate?<span class="text-slate-400 group-open:rotate-45 transition">＋</span></summary>
+            <p class="mt-3 text-slate-600 text-sm">Right now you can test locally. With Stripe webhooks or a small backend, we can update the counter automatically from real payments.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-white border-t">
+    <div class="mx-auto max-w-6xl px-4 py-10 grid md:grid-cols-3 gap-8 items-start">
+      <div>
+        <div class="flex items-center gap-3">
+          <img src="favicon.svg" alt="$1" class="h-9 w-9 rounded-lg" />
+          <div class="display text-lg">One Dollar Dream</div>
+        </div>
+        <p class="mt-2 text-sm text-slate-500">A simple experiment in belief: one dollar, shared widely, to change a life.</p>
+      </div>
+      <div class="text-sm text-slate-600">
+        <div class="font-semibold mb-2">Transparency</div>
+        <p>This page does not promise returns and is not an investment. It’s a voluntary contribution to a public goal. Refunds follow your payment platform’s policies.</p>
+      </div>
+      <div class="text-sm text-slate-600">
+        <div class="font-semibold mb-2">Contact</div>
+        <p>Questions? Add your email/phone here.</p>
+      </div>
+    </div>
+    <div class="border-t">
+      <div class="mx-auto max-w-6xl px-4 py-4 text-xs text-slate-500 flex items-center justify-between">
+        <span>© <span id="year"></span> One Dollar Dream</span>
+        <a href="#home" class="hover:underline">Back to top</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Mobile menu toggle
+    const menu=document.getElementById('menu');
+    const mobile=document.getElementById('mobile');
+    menu?.addEventListener('click',()=> mobile.classList.toggle('hidden'));
+
+    // Footer year
+    document.getElementById('year').textContent=new Date().getFullYear();
+
+    // Progress: try live API first, fallback to local storage
+    const GOAL=1_000_000;
+    const countEl=document.getElementById('count');
+    const raisedEl=document.getElementById('raised');
+    const barEl=document.getElementById('bar');
+
+    function format(n){return n.toLocaleString('en-US')}
+    function renderCount(c){
+      const pct=Math.min(100,(c/GOAL)*100);
+      countEl.textContent=format(c);
+      raisedEl.textContent=format(c*1);
+      barEl.style.width=pct+'%';
+    }
+    function loadLocal(){return Number(localStorage.getItem('od_contrib')||'0')}
+    function saveLocal(v){localStorage.setItem('od_contrib',String(v))}
+
+    async function tryFetchLive(){
+      try{
+        const res = await fetch('/api/totals',{cache:'no-store'});
+        if(!res.ok) throw new Error('bad');
+        const data = await res.json();
+        if(typeof data.count === 'number'){ renderCount(data.count); return true; }
+      }catch(e){}
+      return false;
+    }
+
+    (async ()=>{
+      const ok = await tryFetchLive();
+      if(!ok){ renderCount(loadLocal()); }
+    })();
+
+    // Local "mark paid" for testing. Real site will update from backend webhook.
+    document.getElementById('markPaid').addEventListener('click',()=>{
+      const c = loadLocal()+1; saveLocal(c); renderCount(c);
+      alert('Thank you! Your step is counted on this device. When connected to the backend, totals will reflect globally.');
+    });
+
+    // Share
+    const url=location.href;
+    function webShare(){
+      const text='I just gave $1 to the One Dollar Dream. Join me: '+url;
+      if(navigator.share){ navigator.share({title:'One Dollar Dream', text, url}).catch(()=>{}); }
+      else{ window.open('https://twitter.com/intent/tweet?text='+encodeURIComponent(text),'_blank'); }
+    }
+    document.getElementById('share').addEventListener('click', webShare);
+    document.getElementById('shareTop').addEventListener('click', webShare);
+  </script>
+</body>
+</html>
